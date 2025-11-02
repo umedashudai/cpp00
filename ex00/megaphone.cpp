@@ -3,41 +3,32 @@
 /*                                                        :::      ::::::::   */
 /*   megaphone.cpp                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/01 15:05:35 by shuu              #+#    #+#             */
-/*   Updated: 2025/07/01 16:19:15 by shuu             ###   ########.fr       */
+/*   Updated: 2025/11/01 17:39:24 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <iostream>
-#include <ctype.h>
+#include <cctype>
 
-int main(int ac, char *av[])
+
+int main(int argc, char **argv)
 {
-    int i;
-
-    if (ac == 1)
-    {
-        std::cerr << "* LOUD AND UNBEARABLE FEEDBACK NOISE *" << std::endl;
-        return (1);
-    }
-    i = 1;
-    while (av[i])
-    {
-        std::string str;
-        size_t j = 0;
-        str = av[i];
-        while (j < str.size())
-        {
-            if (islower(str[j]))
-                std::cout << (char)std::toupper(str[j]);
-            else
-                std::cout << str[j];
-            j++;
-        }
-        i++;
-    }
-    std::cout << std::endl;
-    return (0);
+	if (argc > 1)
+	{
+		for (int i = 1; i < argc; i++)
+		{
+			for (int j = 0; argv[i][j] != '\0'; j++)
+				argv[i][j] = (char)toupper(argv[i][j]);
+			std::cout << argv[i];
+			if (argv[i] != NULL)
+				std::cout << " ";
+		}
+		std::cout << std::endl;
+	}
+	else
+		std::cout << "* LOUD AND UNBEARABLE FEEDBACK NOISE *" << std::endl;
+	return (0);
 }

@@ -3,55 +3,69 @@
 /*                                                        :::      ::::::::   */
 /*   Contact.cpp                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/07/01 19:14:05 by shuu              #+#    #+#             */
-/*   Updated: 2025/10/01 21:15:36 by shuu             ###   ########.fr       */
+/*   Created: 2025/11/02 13:19:08 by sumedai           #+#    #+#             */
+/*   Updated: 2025/11/02 13:19:17 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Contact.hpp"
 
-Contact::Contact(){}
-
-Contact::~Contact(){}
-
-void Contact::setFirstName(std::string& firstName)
+Contact::Contact(void)
 {
-    this->_fn = firstName;
 }
 
-void Contact::setLastName(std::string& lastName)
+Contact::~Contact(void)
 {
-    this->_ln = lastName;
 }
 
-void Contact::setNickName(std::string& nickName)
+std::string	Contact::get_fname(void) const
 {
-    this->_nck = nickName;
+	return (this->_fname);
 }
 
-void Contact::setPhoneNumber(std::string& phoneNumber)
+std::string	Contact::get_lname(void) const
 {
-    this->_pn = phoneNumber;
+	return (this->_lname);
 }
 
-void Contact::setDarkestSecret(std::string& darkestSecret)
+std::string	Contact::get_nick(void) const
 {
-    this->_ds = darkestSecret;
+	return (this->_nick);
 }
 
-std::string Contact::getFirstName(void) const
+std::string	Contact::get_phone_num(void) const
 {
-    return (this->_fn);
+	return (this->_phone_num);
 }
 
-std::string Contact::getLastName() const
+std::string	Contact::get_secret(void) const
 {
-    return (this->_ln);
+	return (this->_secret);
 }
 
-std::string Contact::getNickName() const
+void	Contact::set_fname(std::string str)
 {
-    return (this->_nck);
+	this->_fname = str;
+}
+
+void	Contact::set_lname(std::string str)
+{
+	this->_lname = str;
+}
+
+void	Contact::set_nick(std::string str)
+{
+	this->_nick = str;
+}
+
+void	Contact::set_phone_num(std::string str)
+{
+	this->_phone_num = str;
+}
+
+void	Contact::set_secret(std::string str)
+{
+	this->_secret = str;
 }

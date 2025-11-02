@@ -3,35 +3,33 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/07/01 18:13:07 by shuu              #+#    #+#             */
-/*   Updated: 2025/10/31 22:50:21 by shuu             ###   ########.fr       */
+/*   Created: 2025/11/02 13:19:34 by sumedai           #+#    #+#             */
+/*   Updated: 2025/11/02 13:19:39 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "PhoneBook.hpp"
+#include "Phonebook.hpp"
 
-int main(void)
+int	main(void)
 {
-    std::string str;
-    PhoneBook pb;
+	Phonebook 	ph1;
+	std::string	str;
 
-    while (str != "EXIT")
-    {
-        std::cout << "Enter a command > ";
-        getline(std::cin, str);
-        if (str == "ADD")
-            pb.add();
-        else if (str == "SEARCH")
-            pb.search();
-        else
-            continue;
-        if (std::cin.eof())
+	while (str != "EXIT")
+	{
+		std::cout << "Enter a command > ";
+		std::getline(std::cin, str);
+		if (str == "ADD")
+			ph1.add();
+		else if (str == "SEARCH")
+			ph1.search();
+		if (std::cin.eof())
 		{
 			std::cout << std::endl;
 			return (0);
 		}
-    }
-    return (0);
+	}
+	return (0);
 }

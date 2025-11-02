@@ -5,13 +5,13 @@ CC = c++
 FLAGS = -Wall -Wextra -Werror -std=c++98
 RM = rm -f
 
-%.o : %.cpp
-	$(CC) $(FLAGS) -c $^ -o $@ 
+all : $(NAME)
 
 $(NAME) : $(OBJ)
 	$(CC) $(FLAGS) $^ -o $@
 
-all : $(NAME)
+%.o : %.cpp
+	$(CC) $(FLAGS) -c $^ -o $@ 
 
 clean :
 	$(RM) $(OBJ)
