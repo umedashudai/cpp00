@@ -3,22 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   Contact.cpp                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
+/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/02 13:19:08 by sumedai           #+#    #+#             */
-/*   Updated: 2025/11/02 13:19:17 by sumedai          ###   ########.fr       */
+/*   Updated: 2025/11/03 11:48:43 by shuu             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Contact.hpp"
 
-Contact::Contact(void)
-{
-}
+Contact::Contact(void){}
 
-Contact::~Contact(void)
-{
-}
+Contact::~Contact(void){}
 
 std::string	Contact::get_fname(void) const
 {

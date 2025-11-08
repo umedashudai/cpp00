@@ -3,28 +3,27 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+         #
+#    By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2022/03/14 14:11:00 by aperez-b          #+#    #+#              #
-#    Updated: 2025/11/02 19:02:19 by sumedai          ###   ########.fr        #
+#    Updated: 2025/11/06 19:23:25 by shuu             ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
+NAME = crappy
 SRC = Phonebook.cpp Phonebook_utils.cpp Contact.cpp main.cpp
-OBJ = $(SRC:.cpp=.o)
+OBJ = $(SRC:%.cpp=%.o)
 CC = c++
 RM = rm -f
-CPPFLAGS = -Wall -Wextra -Werror -std=c++98 -pedantic
+FLAGS = -Wall -Wextra -Werror -std=c++98 -pedantic
 
-NAME = crappy
+%.o : %.cpp
+	$(CC) $(FLAGS) -c $^ -o $@ 
 
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(CC) $(CPPFLAGS) $^ -o $@ 
-
-%.o : %.cpp
-	$(CC) $(CPPFLAGS) -c $^ -o $@ 
+	$(CC) $(FLAGS) $^ -o $@ 
 
 clean:
 	$(RM) $(OBJ)

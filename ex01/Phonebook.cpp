@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Phonebook.cpp                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
+/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/02 13:19:57 by sumedai           #+#    #+#             */
-/*   Updated: 2025/11/02 13:20:02 by sumedai          ###   ########.fr       */
+/*   Updated: 2025/11/03 15:26:39 by shuu             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,11 +87,6 @@ void	Phonebook::print(Contact contact)
 	std::cout << "Nickname: " << contact.get_nick() << std::endl;
 	std::cout << "Phone Number: " << contact.get_phone_num() << std::endl;
 	std::cout << "Darkest Secret: " << contact.get_secret() << std::endl;
-}
-
-Contact	Phonebook::get_contact(int index)
-{
-	return (this->_contacts[index % 8]);
 }
 
 void	Phonebook::search(void)

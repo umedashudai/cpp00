@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   Contact.hpp                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
+/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/03/23 15:07:43 by aperez-b          #+#    #+#             */
-/*   Updated: 2025/11/02 13:15:02 by sumedai          ###   ########.fr       */
+/*   Updated: 2025/11/03 11:50:14 by shuu             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef CONTACT_HPP
-
 # define CONTACT_HPP
 
 # include <iostream>
